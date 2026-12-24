@@ -1,0 +1,18 @@
+# Secrets & local env
+.env
+.env.*
+!.env.example
+*.token
+
+# Generated exports / local data (keep personal analytics private)
+data/
+reports/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store

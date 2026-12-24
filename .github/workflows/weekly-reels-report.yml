@@ -1,0 +1,32 @@
+name: Weekly Instagram Reels Report
+
+on:
+  workflow_dispatch:
+  # Uncomment after adding INSTAGRAM_ACCESS_TOKEN to Repository Secrets
+  # Runs every Sunday at 10:00 AM IST (04:30 UTC)
+  # schedule:
+  #   - cron: "30 4 * * 0"
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate Reels timing report
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          IG_API_HOST: ${{ vars.IG_API_HOST || 'graph.instagram.com' }}
+          IG_API_VERSION: ${{ vars.IG_API_VERSION || 'v27.0' }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || 'me' }}
+        run: python3 ig_reels_report.py
+      - name: Upload report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: instagram-reels-report
+          path: |
+            reports/best_time_report.md
+            data/reels_metrics.csv
+          retention-days: 30
