@@ -4,7 +4,7 @@
 
 ---
 
-## 1. Binary Pre-Publish Gate (Target: 12/12 PASS Before Uploading)
+## 1. Binary Pre-Publish Gate (Target: 13/13 PASS Before Uploading)
 
 | ID | Rule | Binary PASS Criteria | Proven Failure That Created This Rule |
 |---|---|---|---|
@@ -12,7 +12,7 @@
 | **R2** | High-Contrast Dynamic Frame 0 | Frame 0 has real motion/screen/action + bold dark/saturated contrast | Website Reel opened static seated with washed-out gray `Rs 0` on white wall |
 | **R3** | Share Trigger | Viewer has an obvious reason to send it to a friend/partner (POV humor, shock, challenge) | Website Reel got **`0` shares (`0.0%`)** → `Explore` stuck at `4.7%` |
 | **R4** | Save Trigger | Contains a reusable checklist, formula, range, or reference worth saving | Website Reel got **`0` saves (`0.0%`)** |
-| **R5** | Buyer-Age Targeting (`25–44`) | Names a real business niche (`Gym`, `Clinic`, `Salon`, `Coaching`, `Restaurant`, `Shop`) in the hook | Generic `"₹50,000"` pulled **`55.1%` aged `18–24`** (+14.2 pts) & dropped `25–44` to `40.1%` (-15.0 pts) |
+| **R5** | Pillar-Matched Audience Targeting | **AI/Tools Reels (`18–34` students + IT devs):** lead with a real workflow/skill/security win framed as a builder. **Client Reels (`25–44` buyers):** name a specific business niche (`Gym/Clinic/Salon/Shop`). Never mix random student homework tips with client pitches without a builder bridge. | Website Reel hit `55.1%` `18–24` (+14.2 pts) & `40.1%` `25–44` (-15.0 pts) — fine for AI/dev content, weak for ₹50K website selling |
 | **R6** | Format Rotation | Different format from the immediately preceding Reel | Repetitive `X vs Y` + `पहला/दूसरा/तीसरा` + chair talking-head causes audience & creator fatigue |
 | **R7** | Plain Truth (No Jargon / No Lies) | Everyday Hindi words for SME owners; zero debunkable tech claims | Saying `"₹0 website is always slow"` invites dev trolling (static Vercel sites are fast) |
 | **R8** | Proof Matches Topic | Visual proof matches pitch (Website pitch shows website/booking UI) | Showing only puzzle game during a website client pitch confuses buyers |
@@ -20,6 +20,7 @@
 | **R10** | Timing & Upload Hygiene | Exact `≤ 3.0 wps` word math; single upload only; **5:30–6:30 PM IST** on Sun/Wed/Tue | Duplicate `"IDEA → APP"` upload split views (`617` / `4.7% ER` vs `373` / `1.3% ER`); Wed ~6 PM IST hit **~1.8×–2× typical!** |
 | **R11** | Safe Zone & Clean Layers | Top `250px`, Bottom `400px`, Right `140px` empty; high contrast on actual outfit; old elements fully cleared before next; max 3 fonts; consistent language; `✦` watermark removed | `VS 30 SEC` stuck over boots; corner clutter; `naam` mixed with Hindi; `✦` watermark leaked; right-side icons overlap UI |
 | **R12** | Audio & AI Prompt Hygiene | Audio peak **`-1 dB`** (never `0 dB`); ZERO font names / hex codes / `%` opacity / pixel coords / duplicate URLs in Veo/Gemini prompts | Veo literally printed `Anton`, `ALL CAPS`, `#0F5132`, `Plus Jakarta Sans Bold`, `16%`, `Pla`, `othercompany.comothercompany.com`; audio hit `0 dB` |
+| **R13** | Character Identity Lock & Dynamic World | Vipul's exact character (uploaded reference photo: face, beard, hairstyle, skin tone) MUST appear as the host explaining every Reel. Change **outfit, background, props, and environment** to match each video/scene — **NEVER** alter the face/identity, and never produce faceless-only UI scripts unless explicitly asked. | User explicitly locked personal-brand rule: *"har video mein mera character follow hota hai — wahi explain karega; background/cloth/environment change hoga, character change nahi hoga."* |
 
 ---
 
@@ -32,7 +33,7 @@
 | Share Rate | `≥ 1.0%` | `< 1.0%` | Switch to POV humor, relatable pain, or interactive challenge |
 | Save Rate | `≥ 1.0%` | `< 1.0%` | Add a crisp checklist / blueprint frame worth screenshotting |
 | Follows per 250 Viewers | `≥ 1` | `0` | Add clear follow promise ("daily business online tips") + fix bio |
-| `25–44` Audience Share | `≥ 50%` | `< 50%` | Name a specific paying niche in line 1; stop generic `"₹50K"` clickbait |
+| Target Age Match | Client: `25–44 ≥ 50%` / AI-Dev: `18–34 ≥ 75%` | Below target | Client Reel: name a paying niche in line 1. AI/Dev Reel: show real coding/builder workflow, not generic fluff |
 | Views vs Typical @ 6h | `≥ 1.3×` | `< 1.3×` | Recheck posting window (`5:30–6:30 PM IST` Sun/Wed/Tue) & hook |
 | `0:00–0:01` Like Spike Check | `< 20%` of likes | `≥ 20%` | Early spike = followers liking out of habit; judge by Shares/Saves/Follows instead |
 
@@ -53,9 +54,13 @@
 ### Winning / Proven
 - `"99% GET STUCK! CAN YOU ESCAPE?"` — **PROVEN (`1.7K` views, `11` comments, `11` shares)**
 
-### Next Tests (Targeting `Skip < 55%` + `Shares ≥ 1%` + `25–44` Owners)
-- `"इस वेबसाइट पर 'Book / Call' बटन 3 सेकंड में ढूँढकर दिखाओ!"` *(Interactive game)*
-- `"एक सादे जिम/क्लिनिक के विज़िटिंग कार्ड को मैंने 1 दिन में लाइव बुकिंग वेबसाइट बना दिया!"` *(Makeover)*
+### Next Tests — 3-Segment Strategy (AI Students + IT Employees + Web/App Clients)
+- `"इस वेबसाइट पर 'Book / Call' बटन 3 सेकंड में ढूँढकर दिखाओ!"` *(Interactive game — Clients + Reach)*
+- `"एक सादे जिम/क्लिनिक के विज़िटिंग कार्ड को मैंने 1 दिन में लाइव बुकिंग वेबसाइट बना दिया!"` *(Makeover — `25–44` Clients)*
+- `"Claude Code पर ये 1 FREE Skill लगाते ही सड़ा हुआ UI एजेंसी जैसा बन गया!"` *(Before/After screen demo — AI Students + IT Devs + Client Proof!)*
+- `"GitHub से कोई भी AI Skill install करने से पहले ये देखो — 157 में वायरस/खतरा मिला!"` *(Security shock — massive Share trigger for IT Devs!)*
+- `"AI से App/Website बनाने वाले 90% लोग इस 1 फ़्री चीज़ को छोड़ देते हैं — SKILL.md!"` *(Save trigger — Students + IT Devs)*
+- `"मैंने अपने 1 पुराने क्लाइंट प्रोजेक्ट में AI का ये 1 नया ट्रिक लगाया — 3 दिन का काम 2 घंटे में!"` *(Founder build story — bridges ALL 3 segments!)*
 - `"POV: क्लाइंट ने रात 11 बजे बोला — 'भाई ₹3,000 में Zomato जैसा ऐप बना दो!'"` *(Comedy share magnet)*
 - `"मैंने एक क्लाइंट को खुद मना कर दिया — 'भाई अभी App मत बनवाओ!'"` *(Trust & follow magnet)*
 - `"पैसे देने के बाद अगले 7 दिन डेवलपर असल में क्या करता है?"` *(BTS trust)*
@@ -63,3 +68,16 @@
 ### Retired / Banned Hooks
 - ❌ `"From one idea to Play Store. This is Tarur Infotech."` *(Me-focused, 2s logo sting → 617 views)*
 - ❌ `"चलिए 30 सेकंड में समझते हैं!"` / `"असली फ़र्क़ पता है?"` *(Cliché, `71.7%` skip rate!)*
+
+---
+
+## 5. Character Identity Lock Spec (R13 — Always Attach Reference Photo)
+- **Host:** Vipul (Tarur Infotech) — keep **exact face shape, eyes, eyebrows, nose, beard, hairstyle, and warm Indian skin tone** identical across every Reel and scene.
+- **Current Reference Look (Dec 24, 2026):** Black pullover hoodie with small white mountain icon on left chest, cream trousers, black-dial watch with silver bezel, crisp white sneakers, cream oak-leg armchair, warm beige wall + green palm plant. *(Earlier look: forest green hoodie + walnut armchair + terracotta cushion.)*
+- **What SHOULD Change Per Video/Scene:** Outfit (hoodie / blazer / casual shirt / tech tee), environment (modern office, café, studio, desk setup, outdoor walk-and-talk), lighting, and pose — so videos never feel repetitive.
+- **What MUST NEVER Change:** Vipul's exact face and identity.
+- **Character-Driven Hook Patterns:**
+  - *"देखो — मैंने अपनी ही फ़ोटो पर ये 1 AI trick लगाया, चेहरा बिल्कुल नहीं बदला!"*
+  - *"मेरा वही चेहरा, 5 अलग-अलग studio looks — बस 1 लाइन से!"*
+  - *(Any faceless UI-only script without Vipul's character is an automatic **R13 FAIL**.)*
+
