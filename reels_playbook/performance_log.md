@@ -59,3 +59,50 @@ Track every Reel here with exact metrics, binary scorecard results, root causes,
 ### Next Reel Experiment Target
 - **Format:** Visiting Card → Live Booking Site Makeover (`#3`) **OR** Client POV Comedy Skit (`#2`) **OR** 3-Second Tap Game (`#1`)
 - **Goal for Next Reel:** Skip Rate **`< 55%`**, Shares **`≥ 1%`**, `25–44` share **`≥ 50%`**, Follows **`≥ 1`**, Score **`≥ 5/8 PASS`**.
+
+---
+
+## Reel #2 Tracked — `5 ChatGPT Photo Shortcuts` (Snapshot: Fri Dec 25, 2026 · 9:33 AM IST · **15h old**)
+- **Format:** **3-Row Wireframe** (`BEFORE → AFTER` side-by-side cards top + `/command` input bar middle + Vipul seated pointing up bottom) — `30s`, crossposted to FB
+- **Posted:** ~Thu Dec 24, `~6:30 PM IST` *(tail of `5:30–6:30 PM IST` peak window)*
+- **Instagram Badge:** *"This reel is on fire! More reshares in the first 15 hours than your recent reels."*
+
+### Exact Metrics (with Deltas vs Reel #1)
+- **Total Views:** **`2,464`** (IG: **`2,263`**, FB: **`201`**) — **`~9×` typical IG curve (~`250`)** *(↑ vs `423` / `~1.9×`)*
+  - *Plateau warning:* Shot up `~2h → ~7h` to `~2.1K`, then **flattened `~7h → 15h`!**
+- **Viewers:** **`1,857`** *(↑ vs `218`)* · **Avg Watch Time:** **`7s / 30s` (`~23.3%`)** *(↓ vs `9s / 29s = 31%`)*
+- **Profile Visits:** **`29`** · **Follows:** **`9`** (`1.21` per `250` viewers; **`31%`** profile-to-follow!) *(↑ vs `0`)* · **Bio Link Taps:** **`2`** (`6.9%` of profile visits!)
+- **Likes:** **`73`** (IG `67`, FB `6` · **`3.6%` Lower**) *(↓ % expected with `88.3%` non-followers)*
+- **Comments:** **`2`** (IG `2`, FB `0` · **`0.1%` Lower**) *(↓ from `6` / `2.4%` — **#1 failure!**)*
+- **Shares:** **`47`** (**`2.6%` Higher**) *(↑ from `0` / `0.0%`!)*
+- **Saves:** **`36`** (**`1.9%` Higher**) *(↑ from `0` / `0.0%`!)*
+- **Reposts:** **`8`** (**`0.4%` Higher**) *(↑ from `0` / `0.0%`!)*
+- **Skip Rate (3s):** **`50.5%` (Lower)** *(↓ **`-21.2` pts** from `71.7%`!)*
+- **Retention Curve (measured):** `0s ~100%` → `1s ~91%` → `2s ~71%` → `3s ~58%` → `5s ~49%` → `7s ~36%` → `10s ~33%` → `15s ~21%` → `22s ~18%` → `30s ~12%`
+- **Like Timing:** Peak **`~23%`** at `~0:01` *(improved vs `~37%`, still slightly high)*
+- **Top Sources:** **Reels tab `74.5%`** *(↑ from `35.7%`)* · Feed `11.1%` · **Explore `8.7%`** *(↑ from `4.7%`)* · Stories `2.8%` *(↓ from `12.9%` — cross-share missed?)* · Profile `0.6%` · Search `0.1%`
+- **Audience Split:** **Non-followers `88.3%`** *(↑ from `40.7%`!)* · Followers `11.7%`
+- **Age Split:** **`13–17`: `29.3%`!!** *(↑ from `2.4%`!)* · `18–24`: `32.3%` · `25–34`: `24.2%` · `35–44`: `9.4%` · `45–54`: `2.9%` · `55–64`: `1.2%` · `65+`: `0.7%`
+  - *`18–34` = `56.5%` (teens ate `29.3%`!) · `25–44` = `33.6%`*
+- **Top Countries:** India `94.7%` · Pakistan `2.4%` · Bangladesh `0.6%` · Saudi Arabia `0.4%` · UK `0.3%`
+
+### Binary Scorecard (`1/8` → **`5/8 PASS`**)
+- Views vs Typical (`≥ 1.3×`): **PASS** (`~9.0×`)
+- Skip Rate (`< 55%`): **PASS** (`50.5%`, `-21.2` pts!)
+- Avg Watch % (`≥ 40%`): **FAIL** (`23.3%`, `7s/30s`)
+- Share Rate (`≥ 1.0%`): **PASS** (`2.6%`, `47` shares!)
+- Save Rate (`≥ 1.0%`): **PASS** (`1.9%`, `36` saves!)
+- Follows / 250 Viewers (`≥ 1`): **PASS** (`1.21`, `9` follows!)
+- Target Age Match (`18–34 ≥ 75%` for AI-Dev): **FAIL** (`56.5%` — `13–17` hit `29.3%`!)
+- `0:00–0:01` Like Spike (`< 20%`): **FAIL** (`~23%`, borderline)
+
+### Rules Added / Updated From This Reel
+- **Added R14 (Proven Winning Layout):** **3-Row Wireframe** (`BEFORE → AFTER` top + command bar middle + Vipul seated pointing up bottom) **PROVEN** — cut Skip `71.7% → 50.5%`, drove `47` shares, `36` saves, `9` follows, `88.3%` non-followers!
+- **Added R15 (Mid-Reel Drop + Comment CTA Timing):** `88%` dropped before `0:30`, killing comments (`0.1%`, only `2`!) and flattening the view curve after `~7h`. **Fix:** keep listicles tighter (**`18–22s`, 3 killer items** instead of 5), add an open loop at `0:02` (*"#3 most crazy hai"*), AND surface a **Comment CTA pill by `0:12–0:15`** (not buried at `0:28`!).
+- **Added Note on R5 (Teen Skew):** Basic consumer ChatGPT photo tricks attract **`13–17` school teens (`29.3%`)** — great for reach/shares, weak for IT devs & ₹50K clients. Pivot next Reel to **dev/builder/client-level content** (Claude Code `Frontend Design` / `157 Malicious Skills` / `Card → Live Booking Site`).
+- **Story Push Reminder:** Stories dropped `12.9% → 2.8%` — always cross-share new Reels to Stories within `15–20 min`!
+
+### Next Reel Experiment Target (Reel #3)
+- **Format:** **Claude Code `Frontend Design` / `157 Malicious AI Skills` / `Visiting Card → Live Site`** *(reusing the winning 3-Row visual clarity where helpful, ZERO generic photo tricks!)*
+- **Target Metrics:** Maintain `Skip < 52%`, `Shares ≥ 1.5%`, `Saves ≥ 1.5%`, AND fix **`Avg Watch % ≥ 38–40%`**, **`Comment rate ≥ 0.8%`**, **`13–17 < 15%`**, **`Score ≥ 7/8 PASS`**.
+

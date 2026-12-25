@@ -4,7 +4,7 @@
 
 ---
 
-## 1. Binary Pre-Publish Gate (Target: 13/13 PASS Before Uploading)
+## 1. Binary Pre-Publish Gate (Target: 15/15 PASS Before Uploading)
 
 | ID | Rule | Binary PASS Criteria | Proven Failure That Created This Rule |
 |---|---|---|---|
@@ -21,6 +21,8 @@
 | **R11** | Safe Zone & Clean Layers | Top `250px`, Bottom `400px`, Right `140px` empty; high contrast on actual outfit; old elements fully cleared before next; max 3 fonts; consistent language; `✦` watermark removed | `VS 30 SEC` stuck over boots; corner clutter; `naam` mixed with Hindi; `✦` watermark leaked; right-side icons overlap UI |
 | **R12** | Audio & AI Prompt Hygiene | Audio peak **`-1 dB`** (never `0 dB`); ZERO font names / hex codes / `%` opacity / pixel coords / duplicate URLs in Veo/Gemini prompts | Veo literally printed `Anton`, `ALL CAPS`, `#0F5132`, `Plus Jakarta Sans Bold`, `16%`, `Pla`, `othercompany.comothercompany.com`; audio hit `0 dB` |
 | **R13** | Character Identity Lock & Dynamic World | Vipul's exact character (uploaded reference photo: face, beard, hairstyle, skin tone) MUST appear as the host explaining every Reel. Change **outfit, background, props, and environment** to match each video/scene — **NEVER** alter the face/identity, and never produce faceless-only UI scripts unless explicitly asked. | User explicitly locked personal-brand rule: *"har video mein mera character follow hota hai — wahi explain karega; background/cloth/environment change hoga, character change nahi hoga."* |
+| **R14** | Proven 3-Row Visual Clarity | For tool/demo/makeover Reels, use a **3-Row Visual Stack** (`BEFORE → AFTER` side-by-side top + live action/command bar middle + Vipul seated pointing up bottom) with genuinely **rough `BEFORE`** vs **dramatic `AFTER`**. | Reel #2 (`5 ChatGPT Shortcuts`) proved **huge jump**: Skip `71.7% → 50.5%`, Views `~9×` typical (`2,464`), Shares `0 → 47 (2.6%)`, Saves `0 → 36 (1.9%)`, Follows `0 → 9`, Non-followers `40.7% → 88.3%`! |
+| **R15** | Tight Retention + Early Comment Cue + Story Share | Keep listicles **`18–22s` (3 items, not 5)** OR tease the best item at `0:02` (open loop). Trigger **Comment CTA visually/spoken by `0:12–0:15`**, NEVER buried only at `0:28`. Share every Reel to Stories within `15–20 min`. | Reel #2 flattened at `~7h` (`2.1K → 2.26K`): `Avg watch = 7s/30s (23.3%)`, `88%` left before `0:30`, `Comments = 2 (0.1%)`, `Stories = 2.8%` (down from `12.9%`). |
 
 ---
 
@@ -53,6 +55,7 @@
 
 ### Winning / Proven
 - `"99% GET STUCK! CAN YOU ESCAPE?"` — **PROVEN (`1.7K` views, `11` comments, `11` shares)**
+- **3-Row Wireframe `BEFORE → AFTER` + `/command` Bar + Vipul Pointing Up** (`5 ChatGPT Photo Shortcuts`) — **PROVEN (`2,464` views / `~9×` typical, `50.5%` skip, `47` shares / `2.6%`, `36` saves / `1.9%`, `9` follows, `88.3%` non-followers!)** *(Caveat: simple consumer photo edits skew `29.3%` teen `13–17` — swap topic to Claude Code / Business UI for IT & Client buyers!)*
 
 ### Next Tests — 3-Segment Strategy (AI Students + IT Employees + Web/App Clients)
 - `"इस वेबसाइट पर 'Book / Call' बटन 3 सेकंड में ढूँढकर दिखाओ!"` *(Interactive game — Clients + Reach)*
