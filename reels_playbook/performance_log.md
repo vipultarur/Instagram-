@@ -106,3 +106,50 @@ Track every Reel here with exact metrics, binary scorecard results, root causes,
 - **Format:** **Claude Code `Frontend Design` / `157 Malicious AI Skills` / `Visiting Card → Live Site`** *(reusing the winning 3-Row visual clarity where helpful, ZERO generic photo tricks!)*
 - **Target Metrics:** Maintain `Skip < 52%`, `Shares ≥ 1.5%`, `Saves ≥ 1.5%`, AND fix **`Avg Watch % ≥ 38–40%`**, **`Comment rate ≥ 0.8%`**, **`13–17 < 15%`**, **`Score ≥ 7/8 PASS`**.
 
+---
+
+## Reel #3 Tracked — `Claude Code Video Effects` (`@vipultarur` Auto-DM `"CLAUDE"` PDF) (Snapshot: Sat Dec 26, 2026 · 3:09 PM IST · ~19–21h old)
+- **Format:** Talking-head cutout + floating code-rendered effect previews (`28s`, crossposted to FB, white-frame thumbnail)
+- **Posted:** Fri Dec 25, 2026 *(Christmas evening)*
+
+### Exact Metrics (with Deltas vs Reel #2)
+- **Total Views:** **`977`** (IG: **`919`**, FB: **`58`**) — chart tooltip at **`798` IG** vs **`~380–390` typical (`~2.0–2.1×` typical; live IG `919` ≈ `~2.4×`)** *(↓ vs `2,464` / `~9×`, still solidly above typical & gently climbing!)*
+- **Viewers:** **`526`** *(↓ vs `1,857`)* · **Avg Watch Time:** **`7s / 28s` (`25.0%`)** *(↑ `+1.7` pts vs `23.3%`, **same `7s` ceiling!**)*
+- **Profile Visits:** **`40`** (**`7.60%` of viewers!**) *(↑ **`+38%` raw / `4.9×` rate** vs Reel #2's `29` / `1.56%`!)*
+- **Follows:** **`5`** (**`2.38` per `250` viewers!** · `12.5%` profile-to-follow) *(↑ **`2×` follow efficiency** vs Reel #2's `1.21` / `250`!)*
+- **Bio Link Taps:** **`2`** (`5.0%` of profile visits · **`0.38%` of viewers**, **`3.5×` rate** vs Reel #2's `0.11%`!)
+- **Likes:** **`59`** (IG `59`, FB `0` · **`11.2%` of viewers**) *(↑ vs `3.9%` — follower-skewed)*
+- **Comments:** **`10`** (IG `10`, FB `0` · **`1.90%` of viewers**) *(↑ **`5×` raw / `19×` rate** vs Reel #2's `2` / `0.11%`! Auto-DM `"CLAUDE"` + honest framing worked!)*
+- **Shares:** **`4`** (**`0.76%` of viewers**) *(↓↓ from `47` / `2.53%` — **#1 reach killer!**)*
+- **Saves:** **`7`** (**`1.33%` of viewers**) *(PASS, slightly ↓ vs `36` / `1.94%`)*
+- **Reposts:** **`2`** (**`0.38%` of viewers**) *(≈ flat vs `0.43%`)*
+- **Like Timing:** Peak **`~30%`** at **`~0:01`** *(↑ worse vs `~23%`; secondary bumps `~0:11` `~5%`, `~0:13` `~3.5%`)*
+- **Audience Split:** Followers **`49.2%`** · Non-followers **`50.8%`** *(↓ from `88.3%` non-followers!)*
+- **Age Split (vs Reel #2):**
+  - **`13–17`: `10.0%`** *(↓↓ **`-19.3` pts!** Teen skew FIXED!)*
+  - **`18–24`: `51.5%`** *(↑ `+19.2` pts!)*
+  - **`25–34`: `30.8%`** *(↑ `+6.6` pts!)*
+  - `35–44`: `5.2%` *(↓ `-4.2` pts)* · `45–54`: `1.0%` · `55–64`: `0.8%` · `65+`: `0.7%`
+  - **`18–34` target AI/Dev match = `82.3%`!!** *(↑ `+25.8` pts from `56.5%`!)* · `25–44` = `36.0%`
+- **Not Included in Screenshots (Pending):** Skip Rate (`3s`), Retention curve, Traffic Sources (`Reels / Explore / Stories`), Countries, Gender.
+
+### Binary Scorecard (`4 / 7` Scored Metrics PASS · `1` Pending)
+- Views vs Typical (`≥ 1.3×`): **PASS** (`~2.0–2.4×`)
+- Skip Rate (`< 55%`): **PENDING** *(screenshot not uploaded)*
+- Avg Watch % (`≥ 40%`): **FAIL** (`25.0%`, `7s / 28s` — **stuck at `7s`!**)
+- Share Rate (`≥ 1.0%`): **FAIL** (`0.76%`, `4` shares — killed non-follower explosion!)
+- Save Rate (`≥ 1.0%`): **PASS** (`1.33%`, `7` saves)
+- Follows / 250 Viewers (`≥ 1`): **PASS** (**`2.38`**, all-time best!)
+- Target Age Match (`18–34 ≥ 75%` for AI-Dev): **PASS** (**`82.3%`**!)
+- `0:00–0:01` Like Spike (`< 20%`): **FAIL** (`~30%`, follower habit likes)
+
+### Key Discovery & Rules Added
+- **Biggest Win:** Shifting topic from generic consumer photo tricks → **Claude Code custom workflow + Auto-DM PDF** solved **BOTH** Reel #2 failures at once: **`13–17` teens fell `29.3% → 10.0%`** (`18–34` jumped to **`82.3%`**!) and **Comments exploded `2 → 10` (`1.90%`)**, driving **`40` profile visits (`7.6%`)** and **`2.38` follows/250**!
+- **Biggest Bottleneck:** **`Shares` collapsed `47 → 4` (`0.76%`)** so non-follower reach stayed at `50.8%`, AND **`Avg watch time` stayed flat at `7s` again** (`28–30s` length ceiling!).
+- **Added R16:** **Combine Conversion Engine + Share Engine & Break the `7s` Wall** — never run a pure niche tool Reel without a built-in **Share trigger** (debate, disbelief hook, security shock, relatable client pain), keep target length tight (`18–24s` or rapid pattern-interrupts every `2–3s`), and keep **Auto-DM Keyword PDF/Checklist** active because it proved `5×` comment lift!
+
+### Next Reel Experiment Target (Reel #4 — Ahmedabad Bible Audio App Client Story)
+- **Format:** High-energy Action Client Story (`"3 din mein working app? Kya possible hai?"` + real blurred WhatsApp chat + `BEFORE QUOTING` Save card + `"Guess the budget below!"` comment cue + `DM "APP"`).
+- **Target Metrics:** **`Avg Watch ≥ 38%` (`> 9s` — break `7s` wall!)**, **`Shares ≥ 1.2%`**, **`Saves ≥ 1.5%`**, **`Comments ≥ 1.5%`**, **`Follows ≥ 2/250`**, **`25–44` client share `≥ 45%`**, **`Score ≥ 6–7/8 PASS`**.
+
+

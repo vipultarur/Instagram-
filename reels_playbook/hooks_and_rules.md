@@ -4,7 +4,7 @@
 
 ---
 
-## 1. Binary Pre-Publish Gate (Target: 15/15 PASS Before Uploading)
+## 1. Binary Pre-Publish Gate (Target: 16/16 PASS Before Uploading)
 
 | ID | Rule | Binary PASS Criteria | Proven Failure That Created This Rule |
 |---|---|---|---|
@@ -23,6 +23,7 @@
 | **R13** | Character Identity Lock & Dynamic World | Vipul's exact character (uploaded reference photo: face, beard, hairstyle, skin tone) MUST appear as the host explaining every Reel. Change **outfit, background, props, and environment** to match each video/scene — **NEVER** alter the face/identity, and never produce faceless-only UI scripts unless explicitly asked. | User explicitly locked personal-brand rule: *"har video mein mera character follow hota hai — wahi explain karega; background/cloth/environment change hoga, character change nahi hoga."* |
 | **R14** | Proven 3-Row Visual Clarity | For tool/demo/makeover Reels, use a **3-Row Visual Stack** (`BEFORE → AFTER` side-by-side top + live action/command bar middle + Vipul seated pointing up bottom) with genuinely **rough `BEFORE`** vs **dramatic `AFTER`**. | Reel #2 (`5 ChatGPT Shortcuts`) proved **huge jump**: Skip `71.7% → 50.5%`, Views `~9×` typical (`2,464`), Shares `0 → 47 (2.6%)`, Saves `0 → 36 (1.9%)`, Follows `0 → 9`, Non-followers `40.7% → 88.3%`! |
 | **R15** | Tight Retention + Early Comment Cue + Story Share | Keep listicles **`18–22s` (3 items, not 5)** OR tease the best item at `0:02` (open loop). Trigger **Comment CTA visually/spoken by `0:12–0:15`**, NEVER buried only at `0:28`. Share every Reel to Stories within `15–20 min`. | Reel #2 flattened at `~7h` (`2.1K → 2.26K`): `Avg watch = 7s/30s (23.3%)`, `88%` left before `0:30`, `Comments = 2 (0.1%)`, `Stories = 2.8%` (down from `12.9%`). |
+| **R16** | Break the `7s` Ceiling + Pair Auto-DM Leads With a Share Trigger | Keep **Auto-DM Keyword Guide** active (proven `5×` comment lift & `2.38` follows/250!), **AND** pair every Reel with a built-in **Share reason** (disbelief/debate hook, security shock, relatable client story) + tighter `18–24s` runtime / faster `2–3s` pattern interrupts. | Reel #3 (`Claude Code Effects`, `28s`) nailed **target age (`82.3%` `18–34`, teens `29.3% → 10%`)**, **`10` comments (`1.90%`)**, **`40` profile visits (`7.6%`)**, **`2.38` follows/250**, BUT **stalled at `977` views (`50.8%` non-followers)** because **`Shares` fell to `4` (`0.76%`)** & **avg watch stayed stuck at `7s` (`25%`)**. |
 
 ---
 
@@ -56,6 +57,7 @@
 ### Winning / Proven
 - `"99% GET STUCK! CAN YOU ESCAPE?"` — **PROVEN (`1.7K` views, `11` comments, `11` shares)**
 - **3-Row Wireframe `BEFORE → AFTER` + `/command` Bar + Vipul Pointing Up** (`5 ChatGPT Photo Shortcuts`) — **PROVEN (`2,464` views / `~9×` typical, `50.5%` skip, `47` shares / `2.6%`, `36` saves / `1.9%`, `9` follows, `88.3%` non-followers!)** *(Caveat: simple consumer photo edits skew `29.3%` teen `13–17` — swap topic to Claude Code / Business UI for IT & Client buyers!)*
+- **Claude Code Workflow + Comment Keyword Auto-DM PDF** (`"CLAUDE"` DM Guide, Reel #3) — **PROVEN CONVERSION ENGINE (`82.3%` `18–34` target age, teens crushed `29.3% → 10.0%`, `10` comments / `1.90%` — `5×` raw jump, `40` profile visits / `7.6%`, `2.38` follows/250!)** *(Caveat: only `4` shares / `0.76%` stalled reach at `977` views — MUST pair with a stronger Share trigger & break the `7s` avg-watch wall!)*
 
 ### Next Tests — 3-Segment Strategy (AI Students + IT Employees + Web/App Clients)
 - `"इस वेबसाइट पर 'Book / Call' बटन 3 सेकंड में ढूँढकर दिखाओ!"` *(Interactive game — Clients + Reach)*
