@@ -4,7 +4,7 @@
 
 ---
 
-## 1. Binary Pre-Publish Gate (Target: 16/16 PASS Before Uploading)
+## 1. Binary Pre-Publish Gate (Target: 17/17 PASS Before Uploading)
 
 | ID | Rule | Binary PASS Criteria | Proven Failure That Created This Rule |
 |---|---|---|---|
@@ -24,6 +24,7 @@
 | **R14** | Proven 3-Row Visual Clarity | For tool/demo/makeover Reels, use a **3-Row Visual Stack** (`BEFORE → AFTER` side-by-side top + live action/command bar middle + Vipul seated pointing up bottom) with genuinely **rough `BEFORE`** vs **dramatic `AFTER`**. | Reel #2 (`5 ChatGPT Shortcuts`) proved **huge jump**: Skip `71.7% → 50.5%`, Views `~9×` typical (`2,464`), Shares `0 → 47 (2.6%)`, Saves `0 → 36 (1.9%)`, Follows `0 → 9`, Non-followers `40.7% → 88.3%`! |
 | **R15** | Tight Retention + Early Comment Cue + Story Share | Keep listicles **`18–22s` (3 items, not 5)** OR tease the best item at `0:02` (open loop). Trigger **Comment CTA visually/spoken by `0:12–0:15`**, NEVER buried only at `0:28`. Share every Reel to Stories within `15–20 min`. | Reel #2 flattened at `~7h` (`2.1K → 2.26K`): `Avg watch = 7s/30s (23.3%)`, `88%` left before `0:30`, `Comments = 2 (0.1%)`, `Stories = 2.8%` (down from `12.9%`). |
 | **R16** | Break the `7s` Ceiling + Pair Auto-DM Leads With a Share Trigger | Keep **Auto-DM Keyword Guide** active (proven `5×` comment lift & `2.38` follows/250!), **AND** pair every Reel with a built-in **Share reason** (disbelief/debate hook, security shock, relatable client story) + tighter `18–24s` runtime / faster `2–3s` pattern interrupts. | Reel #3 (`Claude Code Effects`, `28s`) nailed **target age (`82.3%` `18–34`, teens `29.3% → 10%`)**, **`10` comments (`1.90%`)**, **`40` profile visits (`7.6%`)**, **`2.38` follows/250**, BUT **stalled at `977` views (`50.8%` non-followers)** because **`Shares` fell to `4` (`0.76%`)** & **avg watch stayed stuck at `7s` (`25%`)**. |
+| **R17** | Zero-Raw-Feel High-Motion Cinematic Standard (Permanent Default) | **Every Reel script & AI prompt MUST eliminate raw/static talking-head feel:** start mid-motion at `0.0s` (lean-in, snap, whip-grab, or slam-zoom); purposeful visual/camera shift every `1.5–2.5s`; dynamic lighting contrast (moody dark spotlight ↔ bright studio); 3-layer depth (single-line sculpted text/skyline behind hair cutout + expressive host + crisp foreground floating props/UI); full SFX choreography (snap, bass drop, whip-whoosh, chime, ticks, hard beat stop); clean `100%` vanish before next beat; seamless match-cut/loop ending; prepend **High-Fidelity Character Sheet & Face Lock** block for AI video (chest-up/waist-up framing so face stays tack-sharp!). | User explicitly locked Reel #4's polished high-motion style (*"सारे रॉ फिल निकाल दिए और मूवमेंट वाले और मोशन वाले वीडियो बनाया... आगे से ऐसा ही रील बनानी है हमें"*). Keep **this energy/polish constant**, while rotating *story/format* per `R6`. |
 
 ---
 
@@ -78,7 +79,7 @@
 
 ## 5. Character Identity Lock Spec (R13 — Always Attach Reference Photo)
 - **Host:** Vipul (Tarur Infotech) — keep **exact face shape, eyes, eyebrows, nose, beard, hairstyle, and warm Indian skin tone** identical across every Reel and scene.
-- **Current Reference Look (Dec 24, 2026):** Black pullover hoodie with small white mountain icon on left chest, cream trousers, black-dial watch with silver bezel, crisp white sneakers, cream oak-leg armchair, warm beige wall + green palm plant. *(Earlier look: forest green hoodie + walnut armchair + terracotta cushion.)*
+- **Primary Reference Look (Dec 26, 2026):** Open powder-blue collared zip jacket over charcoal-gray textured knit crewneck sweater, black cargo pants (crossed legs), black-dial watch on left wrist, white sneakers, cream upholstered armchair, warm beige seamless wall + green plant on left. *(Previous looks: Dec 24 black mountain-logo hoodie + beige wall; Dec 22 forest green hoodie + walnut armchair.)*
 - **What SHOULD Change Per Video/Scene:** Outfit (hoodie / blazer / casual shirt / tech tee), environment (modern office, café, studio, desk setup, outdoor walk-and-talk), lighting, and pose — so videos never feel repetitive.
 - **What MUST NEVER Change:** Vipul's exact face and identity.
 - **Character-Driven Hook Patterns:**
@@ -86,3 +87,20 @@
   - *"मेरा वही चेहरा, 5 अलग-अलग studio looks — बस 1 लाइन से!"*
   - *(Any faceless UI-only script without Vipul's character is an automatic **R13 FAIL**.)*
 
+---
+
+## 6. Default Zero-Raw-Feel High-Motion Action Blueprint (R17 — Always Apply)
+Locked permanently from **Reel #4 (`Ahmedabad Bible Audio App`)** — every future Reel script & AI video prompt MUST remove all raw/flat/static feel using these **6 mandatory ingredients**:
+1. **0.0s Physical Pattern Interrupt:** Open **mid-motion** — lean-in toward lens, crisp finger-snap, whip-grab, or snappy camera slam-zoom (never a calm static chair waiting to talk).
+2. **Continuous Motion Every `1.5–2.5s`:** Purposeful punch-in zooms, whip-cuts, parallax pullbacks, gentle handheld energy, and dynamic **lighting contrast flips** (*moody dark spotlight* for dramatic hooks/phone zooms/CTAs ↔ *bright crisp studio* for warm storytelling beats). Keep shake subtle so Vipul's face stays tack-sharp!
+3. **3-Layer Depth Architecture:**
+   - **Back Layer (behind hair/shoulders cutout):** Oversized sculpted **single-line** display words (NEVER awkward 2-line wraps!), minimal skyline/outline texture, glowing pin.
+   - **Mid Layer (Host):** Expressive Vipul (eyebrow spikes, genuine nods, 3-finger visual counts, phone whip-grab, pointing, natural match-cut hand loop).
+   - **Front Layer (Floating Foreground):** Dynamic stopwatch, glowing notification ripple cards, 3D phone mockups, crisp Save checklist cards, subtle foreground bokeh/sparks.
+4. **Clean `100%` Vanish + Seamless Loop:** Every outgoing graphic/badge MUST explicitly **fade out completely and vanish** before the next beat enters; end posture eases smoothly back toward Frame `0.0s` pose for an invisible replay loop.
+5. **Full SFX Choreography (`-1.0 dB` Peak):** Finger-snap + bass drop at start, rapid ticks/clicks on visual counters/checklists, soft message pops, whip-whooshes on lighting/zoom transitions, glass chime on reveals, ducked `8–10%` background groove with **hard beat-stop at the end**.
+6. **AI Video Quality & Privacy Guards:**
+   - Prepend the **High-Fidelity Character Sheet & Face Lock** block at the top of every Google Flow/Veo prompt (frame **chest-up / waist-up** so face pixels stay large & razor-sharp; zero plastic smoothing/morphing).
+   - Strictly obey **R12** (zero font names, `#hex` codes, `px` coords, `%` numbers, or baked subtitles inside AI prompts).
+   - Strictly **heavily mosaic-blur** any real client DP, name, phone number, or status line — verify every frame before upload.
+- **Note on Format Rotation (`R6`):** Keep this **high-motion cinematic energy & zero-raw polish constant on EVERY Reel**, while still rotating the **story/format** (`Real Client Story` / `POV Skit` / `3-Row Demo` / `Security Shock` / `Challenge Game`).
