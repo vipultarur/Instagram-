@@ -152,4 +152,42 @@ Track every Reel here with exact metrics, binary scorecard results, root causes,
 - **Format:** High-energy Action Client Story (`"3 din mein working app? Kya possible hai?"` + real blurred WhatsApp chat + `BEFORE QUOTING` Save card + `"Guess the budget below!"` comment cue + `DM "APP"`).
 - **Target Metrics:** **`Avg Watch ≥ 38%` (`> 9s` — break `7s` wall!)**, **`Shares ≥ 1.2%`**, **`Saves ≥ 1.5%`**, **`Comments ≥ 1.5%`**, **`Follows ≥ 2/250`**, **`25–44` client share `≥ 45%`**, **`Score ≥ 6–7/8 PASS`**.
 
+---
+
+## Retention Curve & Traffic Audit — Reels #2, #3 & #4 (Snapshot: Sun Dec 27, 2026 · 4:53 PM IST)
+> *Exact retention percentages measured directly via PIL against each screenshot's `100% / 50% / 0%` horizontal gridlines (not eyeballed). Metrics not present in these screenshots remain `PENDING`.*
+
+### Side-by-Side Measured Retention Curve & Traffic Sources
+| Metric | **Reel #2 (`5 ChatGPT Shortcuts`, `30s`)** | **Reel #3 (`Claude Code Effects`, `28s`)** | **Reel #4 (`Ahmedabad Bible App`, `30s`)** |
+|---|---:|---:|---:|
+| **Frame 0 Thumbnail** | **3-Row `BEFORE → AFTER` + `/command` bar** | Plain talking-head on white grid | Wide seated blue-jacket Vipul on beige wall |
+| **`0s` Retained** | `~98.9%` | `~98.3%` | `~98.3%` |
+| **`1s` Retained** | **`~82.0%`** *(BEST)* | `~69.3%` | `~74.6%` |
+| **`2s` Retained** | **`~64.0%`** *(BEST)* | `~49.2%` *(WORST)* | `~56.5%` |
+| **`3s` Retained (Hook Test)** | **`~55.1%`** *(BEST — `~44.9%` lost)* | **`~40.2%`** *(`~59.8%` lost!)* | **`~41.8%`** *(`~58.2%` lost!)* |
+| **`5s` Retained** | **`~39.3%`** | `~27.9%` | `~31.6%` |
+| **`7s` Retained** | **`~32.6%`** | `~22.3%` | `~29.4%` |
+| **`10s` Retained** | `~23.6%` | `~17.9%` | **`~26.0%`** *(BEST!)* |
+| **`15s` Retained** | `~16.9%` | `~13.4%` | **`~19.2%`** *(BEST!)* |
+| **`22s` Retained** | `~11.2%` | `~10.1%` | **`~16.9%`** *(BEST!)* |
+| **End (`28–30s`)** | `~5.6%` | `~6.7%` | **`~13.6%`** (**`2.4×` Reel #2!**) |
+| **Comment Rate** | `0.3%` (`Lower`) *(↑ from `0.1%` @ 15h)* | **`1.4%` (`Higher`)** *(Auto-DM `"CLAUDE"`)* | `PENDING` *(not in screenshot)* |
+| **Reels Tab Share** | **`77.4%`** *(↑ from `74.5%` @ 15h)* | `36.6%` | `25.9%` |
+| **Explore Share** | **`8.6%`** *(~flat vs `8.7%`)* | `PENDING` *(cut off)* | `PENDING` *(visible below `4.5%`)* |
+| **Feed Share** | `7.6%` | `27.7%` | **`43.8%`** |
+| **Stories Share** | `PENDING` *(was `2.8%` @ 15h)* | `PENDING` *(visible below `27.7%`)* | **`22.4%`** *(↑ huge Story push!)* |
+| **Profile Share** | `PENDING` | `PENDING` | `4.5%` |
+| **Views / Shares / Saves / Follows / Age** | *See Reel #2 section above* | *See Reel #3 section above* | `PENDING` *(Overview/Engagement/Audience tabs not yet uploaded)* |
+
+### External Hook Benchmark Saved (`@ameliagonzamonte`, Explore screenshot)
+- **Stats visible:** `3,751` likes · `80` comments · `122` reposts · **`2,445` shares** · **`8,297` saves** (`Save/Like = 2.21×`!)
+- **4-Point Hook Formula shown:** (1) Appeals to a wide audience · (2) Triggers a specific emotion · (3) Has a curiosity gap · (4) Proves authority.
+
+### Breakthrough Diagnosis (Reels #2 + #3 + #4 Combined)
+- **Each Reel proved ONE separate winning engine:**
+  - **Reel #2 (`BEFORE → AFTER` Frame 0)** **WON `0–3 s` (`55.1%` kept → `77.4%` Reels tab!)**, *lost end-retention (`5.6%`) & comments (`0.3%`)*.
+  - **Reel #3 (Auto-DM keyword)** **WON comments (`1.4%` `Higher`)**, *lost `0–3 s` (`40.2%` kept) due to plain Frame 0*.
+  - **Reel #4 (`R17` high-motion storytelling + Story push)** **WON `3–30 s` holding (`13.6%` finished — `2.4×` Reel #2!) & Stories (`22.4%`)**, *lost `0–3 s` (`41.8%` kept) because Frame 0 showed a wide seated chair with zero visible proof/result!*
+- **Rule Added:** **`R18` — Combine Frame-0 Visual Proof + 4-Point Hook Check** (NEVER open with `2+ s` of a dim/boring/wide static setup — trigger the visual contrast/result **inside `0.0–1.0 s`**, hit the major pattern interrupt **before `2.0 s`**, and keep `R17` motion + `R16` Auto-DM!).
+
 
