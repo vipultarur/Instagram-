@@ -105,3 +105,20 @@ Locked permanently from **Reel #4 (`Ahmedabad Bible Audio App`)** — every futu
    - Strictly obey **R12** (zero font names, `#hex` codes, `px` coords, `%` numbers, or baked subtitles inside AI prompts).
    - Strictly **heavily mosaic-blur** any real client DP, name, phone number, or status line — verify every frame before upload.
 - **Note on Format Rotation (`R6`):** Keep this **high-motion cinematic energy & zero-raw polish constant on EVERY Reel**, while still rotating the **story/format** (`Real Client Story` / `POV Skit` / `3-Row Demo` / `Security Shock` / `Challenge Game`).
+
+---
+
+## 7. Combined Winning Reel Formula (`R18` + `R17` + `R16` — Always Apply)
+Built from Dec 27 measured retention curves proving each Reel previously nailed only ONE piece:
+- **Reel #2 (`BEFORE → AFTER` Frame 0):** `55.1% @ 3s`, `77.4%` Reels tab — *weak end hold (`5.6%`) & comments (`0.3%`)*.
+- **Reel #3 (Auto-DM `"CLAUDE"`):** `1.4%` comments — *weak `0–3s` (`40.2%`)*.
+- **Reel #4 (`R17` motion + Story push):** **`13.6%` end hold (`2.4×`)** & **`22.4%` Stories** — *weak `0–3s` (`41.8%`)*.
+
+**Permanent Default Blueprint for Every Future Reel (`18–24 s`):**
+1. **`0.0–0.6 s` — Frame-0 Visual Proof Flash (`R18`):** Start with a fast `BEFORE | AFTER` split flash (or live glowing result vs dull original) + bold 2–4 word top text.
+2. **`0.6–1.8 s` — Micro Setup + Fast Interrupt (`R18`):** Keep any "boring/before" line **`≤ 1.2 s` max** — trigger the main pattern interrupt (shoulder bump, kick, snap, or shock reveal) **before `2.0 s`**.
+3. **4-Point Hook Gate (`0–3 s`):** Verify (1) **Wide audience appeal**, (2) **Specific emotion**, (3) **Curiosity gap**, (4) **Instant authority**.
+4. **`2–20 s` — High-Motion Core (`R17`):** Visual/camera/lighting shift every `1.5–2.5 s`, tactile crisp SFX (`-1.0 dB` master ceiling, zero clipping), exact Vipul face lock (`R13`).
+5. **Single Conversion Engine + Story Push (`R16` / `R15`):** End cleanly on **one** clear CTA (Auto-DM keyword like `"LIGHT"` / `"CLAUDE"` / `"APP"`, or `WhatsApp`), **cross-share to Stories within `15–20 min`**.
+- **Next Target Benchmarks:** **`3s` retained `≥ 55%`** · **`End retention ≥ 15%`** · **`Comments ≥ 1.4%`** · **`Reels tab ≥ 60%`**.
+
