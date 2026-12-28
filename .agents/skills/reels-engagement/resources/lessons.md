@@ -10,4 +10,6 @@ Read this file before writing any reel/video script. Whenever the user corrects 
 6. **Weak Frame 0 (`0–3 s` cliff):** Never open the first 2 seconds on a plain talking head, wide static seated shot or dim boring setup. Show visual proof/contrast/result in Frame 0 itself, trigger the main pattern interrupt before 2 s, and ensure the hook hits wide appeal, emotion, curiosity and authority.
 7. **Cutoff audio & missing live walkthrough:** Never end a clip tightly on a key word (like "teesra!") where audio can clip off — leave a short breath/beat tail. Preserve requested script text verbatim, and whenever explaining a tool/website, show its live preview with a smooth cursor pointing out each step in order.
 8. **Text placed too low on screen:** Never put on-screen text low near the bottom edge/caption zone. Always place phrases in the middle of the frame, around chest level, without covering eyes or mouth.
+9. **Scattered messy text & static standing host:** Never tell AI video to place words "scattered loosely/diagonally" (it creates messy confetti) — lock big/small words into one clean, tight, aligned 3-tier editorial block. And never leave the host standing still watching UI — make them step, turn, lean, and physically interact (grab, tap, spin, snap, toss) with dynamic camera movement.
+
 

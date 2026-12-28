@@ -135,7 +135,9 @@ Apply to ALL on-screen text across Reels (never copy any source video's wording,
 
 - **Colors:** Keyword `#D3FC1D` *(⚠️ on pure `#FFFFFF` contrast is only **`1.19:1`** — unreadable outdoors! Use deeper `#6E8F00` [`3.76:1`] on white, or put `#D3FC1D` over dark surfaces/behind dark clothes/UI [`16.20:1`])*; normal words `#FFFFFF` (dark bg) or `#111111` (light bg); soft or no shadow, zero outline, zero box.
 - **Scale (`1080×1920`):** Keyword `170–230 px` (`~3×`), normal `60–76 px`, small credit `24–28 px` at `60%` opacity.
-- **Layout:** `1` keyword per phrase, `3–7` words max; **NEVER put text low on the screen — always place in the middle, around chest level**, with loose uneven placement around the keyword (not centered subtitles); beside/across chest or **behind subject cutout**; never cover eyes/mouth; safe zone **`80 px` sides, `250 px` top, `420 px` bottom**.
+- **Layout:** `1` keyword per phrase, `3–7` words max; **NEVER put text low on the screen — always place in the middle, around chest level**, locked inside **ONE clean, tight, crisp-aligned 3-tier editorial stack** (small connector line → giant tight-kissing keyword → medium-bold kicker — **NEVER scattered loosely/chaotically across the frame!**); never cover eyes/mouth; safe zone **`80 px` sides, `250 px` top, `420 px` bottom**.
+- **Host Motion Lock (`R17` Upgrade):** Never leave Vipul standing passively in one spot. Make him **physically move and interact** (step across frame, lean around floating 3D cards, grab/slide/tap/snap/toss UI & prompt cards) with dynamic arc/push-in/pan camera tracking!
+
 
 - **Motion:** Word-by-word synced to spoken word — `blur 8px → 0`, `scale 0.96 → 1` in `0.12–0.18 s`; hold until phrase ends, then all clear on next cut; `0–0.3 s` short horizontal glitch intro; **zero bounce, spin, or typewriter**.
 - **AI Prompt Guard (`R12`):** Never paste font names, `#hex`, `px`, `em`, or `%` inside Google Flow/Veo prompts — translate into pure visual English there, and use exact specs above in CapCut/Remotion.
