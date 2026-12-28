@@ -122,3 +122,21 @@ Built from Dec 27 measured retention curves proving each Reel previously nailed 
 5. **Single Conversion Engine + Story Push (`R16` / `R15`):** End cleanly on **one** clear CTA (Auto-DM keyword like `"LIGHT"` / `"CLAUDE"` / `"APP"`, or `WhatsApp`), **cross-share to Stories within `15–20 min`**.
 - **Next Target Benchmarks:** **`3s` retained `≥ 55%`** · **`End retention ≥ 15%`** · **`Comments ≥ 1.4%`** · **`Reels tab ≥ 60%`**.
 
+---
+
+## 8. Locked Reel Text Style — "Lime Keyword" (Permanent Default)
+Apply to ALL on-screen text across Reels (never copy any source video's wording, handle, or brand):
+
+| Language | Keyword Font | Normal Font | Tracking (Keyword) | Line Height |
+|---|---|---|---|---|
+| **English / Hinglish** | `Inter 900` | `Inter 500` | `-0.04em` | `0.9` *(tight / slight overlap OK)* |
+| **Gujarati** | `Anek Gujarati 800` | `Noto Sans Gujarati 500` | `0` | `1.05–1.15` *(protect matras)* |
+| **Hindi** | `Anek Devanagari 800` | `Noto Sans Devanagari 500` | `0` | `1.05–1.15` *(protect matras)* |
+
+- **Colors:** Keyword `#D3FC1D` *(⚠️ on pure `#FFFFFF` contrast is only **`1.19:1`** — unreadable outdoors! Use deeper `#6E8F00` [`3.76:1`] on white, or put `#D3FC1D` over dark surfaces/behind dark clothes/UI [`16.20:1`])*; normal words `#FFFFFF` (dark bg) or `#111111` (light bg); soft or no shadow, zero outline, zero box.
+- **Scale (`1080×1920`):** Keyword `170–230 px` (`~3×`), normal `60–76 px`, small credit `24–28 px` at `60%` opacity.
+- **Layout:** `1` keyword per phrase, `3–7` words max; loose uneven placement around the keyword (not centered subtitles); empty space beside face or **behind subject cutout**; never cover eyes/mouth; safe zone **`80 px` sides, `250 px` top, `420 px` bottom**.
+- **Motion:** Word-by-word synced to spoken word — `blur 8px → 0`, `scale 0.96 → 1` in `0.12–0.18 s`; hold until phrase ends, then all clear on next cut; `0–0.3 s` short horizontal glitch intro; **zero bounce, spin, or typewriter**.
+- **AI Prompt Guard (`R12`):** Never paste font names, `#hex`, `px`, `em`, or `%` inside Google Flow/Veo prompts — translate into pure visual English there, and use exact specs above in CapCut/Remotion.
+
+
