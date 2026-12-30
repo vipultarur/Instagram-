@@ -4,7 +4,7 @@
 
 ---
 
-## 1. Binary Pre-Publish Gate (Target: 18/18 PASS Before Uploading)
+## 1. Binary Pre-Publish Gate (Target: 19/19 PASS Before Uploading)
 
 | ID | Rule | Binary PASS Criteria | Proven Failure That Created This Rule |
 |---|---|---|---|
@@ -26,6 +26,7 @@
 | **R16** | Break the `7s` Ceiling + Pair Auto-DM Leads With a Share Trigger | Keep **Auto-DM Keyword Guide** active (proven `5×` comment lift & `2.38` follows/250!), **AND** pair every Reel with a built-in **Share reason** (disbelief/debate hook, security shock, relatable client story) + tighter `18–24s` runtime / faster `2–3s` pattern interrupts. | Reel #3 (`Claude Code Effects`, `28s`) nailed **target age (`82.3%` `18–34`, teens `29.3% → 10%`)**, **`10` comments (`1.90%`)**, **`40` profile visits (`7.6%`)**, **`2.38` follows/250**, BUT **stalled at `977` views (`50.8%` non-followers)** because **`Shares` fell to `4` (`0.76%`)** & **avg watch stayed stuck at `7s` (`25%`)**. |
 | **R17** | Zero-Raw-Feel High-Motion Cinematic Standard (Permanent Default) | **Every Reel script & AI prompt MUST eliminate raw/static talking-head feel:** start mid-motion at `0.0s` (lean-in, snap, whip-grab, or slam-zoom); purposeful visual/camera shift every `1.5–2.5s`; dynamic lighting contrast (moody dark spotlight ↔ bright studio); 3-layer depth (single-line sculpted text/skyline behind hair cutout + expressive host + crisp foreground floating props/UI); full SFX choreography (snap, bass drop, whip-whoosh, chime, ticks, hard beat stop); clean `100%` vanish before next beat; seamless match-cut/loop ending; prepend **High-Fidelity Character Sheet & Face Lock** block for AI video (chest-up/waist-up framing so face stays tack-sharp!). | User explicitly locked Reel #4's polished high-motion style (*"सारे रॉ फिल निकाल दिए और मूवमेंट वाले और मोशन वाले वीडियो बनाया... आगे से ऐसा ही रील बनानी है हमें"*). Keep **this energy/polish constant**, while rotating *story/format* per `R6`. |
 | **R18** | Frame-0 Visual Proof + 4-Point Hook Check (Beat the `0–3s` Cliff!) | **NEVER spend `0–2.5s` on a dull, dim, wide, or plain talking-head setup!** Frame `0.0s` MUST show instant **visual proof/contrast/result** (e.g., `BEFORE \| AFTER` flash, glowing neon vs dull, or action hit inside `0–1.5s`), AND pass all **4 Hook Checks**: (1) **Wide appeal**, (2) **Specific emotion**, (3) **Curiosity gap**, (4) **Instant authority**. Combine this **Frame-0 proof** (`Reel #2`: `55.1%` @ 3s, `77.4%` Reels tab) WITH **`R17` high-motion storytelling** (`Reel #4`: **`13.6%` end retention — `2.4×`!**) + **`R16` Auto-DM** (`Reel #3`: `1.4%` comment rate)! | Dec 27 PIL-measured retention audit proved plain Frame 0 killed `0–3s` retention: **Reel #3** plain grid head = **`40.2%` @ 3s** (`36.6%` Reels tab), **Reel #4** wide seated chair = **`41.8%` @ 3s** (`25.9%` Reels tab), vs **Reel #2** `BEFORE→AFTER` Frame 0 = **`55.1%` @ 3s** (**`77.4%` Reels tab!**). Meanwhile Reel #4's `R17` motion crushed `3–30s` hold (**`13.6%` end vs `5.6%` & `6.7%`!**). |
+| **R19** | Attached Character Sheet + Outfit Lock & Default Light Theme | Every AI prompt MUST start by locking **`Image 1` (Character Sheet)** for exact face/identity AND **`Image 2` (Outfit Photo)** for exact clothing (never invent/recolor). **ALWAYS use a bright, crisp, dimensional LIGHT theme** (daylight white / soft warm-ivory studio w/ soft gradients & bokeh; dark theme only if explicitly requested!). On light bg, keep text high-contrast (`#111111` normal; `#6E8F00` keyword OR `#D3FC1D` strictly inside dark UI/pills). | User locked permanently (Dec 30, 2026): *"Update prompt fist mention use attached outfit for attached character sheet — Always use light theme — This 2 add in rule and hook."* |
 
 ---
 
@@ -78,10 +79,12 @@
 
 ---
 
-## 5. Character Identity Lock Spec (R13 — Always Attach Reference Photo)
+## 5. Character Identity Lock Spec (R13 + R19 — Always Attach Character Sheet & Outfit Photo)
 - **Host:** Vipul (Tarur Infotech) — keep **exact face shape, eyes, eyebrows, nose, beard, hairstyle, and warm Indian skin tone** identical across every Reel and scene.
+- **Mandatory Top-of-Prompt Attachment Rule (`R19`):** ALWAYS state at the top of every AI video/image prompt: **`Image 1` = attached Character Sheet** (identity/face lock) and **`Image 2` = attached Outfit / Clothing Photo** (exact garments, color, collar, fit, fabric, layers, visible accessories — never invent or recolor!).
+- **Mandatory Default Environment (`R19` — Always Light Theme):** Default every Reel, AI prompt, and cover to a **bright, crisp, dimensional LIGHT theme** (daylight white / soft warm-ivory studio with diagonal light gradients, subtle cool-grey corner depth, crisp rim glow, and gentle bokeh — dark studio ONLY when explicitly requested!).
 - **Primary Reference Look (Dec 26, 2026):** Open powder-blue collared zip jacket over charcoal-gray textured knit crewneck sweater, black cargo pants (crossed legs), black-dial watch on left wrist, white sneakers, cream upholstered armchair, warm beige seamless wall + green plant on left. *(Previous looks: Dec 24 black mountain-logo hoodie + beige wall; Dec 22 forest green hoodie + walnut armchair.)*
-- **What SHOULD Change Per Video/Scene:** Outfit (hoodie / blazer / casual shirt / tech tee), environment (modern office, café, studio, desk setup, outdoor walk-and-talk), lighting, and pose — so videos never feel repetitive.
+- **What SHOULD Change Per Video/Scene:** Outfit (via attached `Image 2`), props, lighting mood (within light theme), and pose — so videos never feel repetitive.
 - **What MUST NEVER Change:** Vipul's exact face and identity.
 - **Character-Driven Hook Patterns:**
   - *"देखो — मैंने अपनी ही फ़ोटो पर ये 1 AI trick लगाया, चेहरा बिल्कुल नहीं बदला!"*
