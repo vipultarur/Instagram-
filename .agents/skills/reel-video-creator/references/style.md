@@ -38,4 +38,7 @@
 - `{"type":"stamp","text":"SCROLLED PAST"}` red stamp
 - `{"type":"image","path":"assets/product.png"}` user-supplied picture or screenshot
 
-With `left` or `right`, widgets go to the opposite side automatically.
+With `left` or `right`, widgets go to the opposite side automatically (470 px wide, inside safe margins).
+Optional `"hold": 1.4` on any scene adds extra visual breathing/comparison time (when running without `voice.wav`).
+Devanagari Hindi text automatically switches to `Anek Devanagari 800` (`big`) and `Noto Sans Devanagari 500` (`serif`); light scenes use high-contrast `#4E6800` for `big` keywords, dark scenes use `#C6F04A`.
+

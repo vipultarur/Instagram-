@@ -14,7 +14,8 @@ Output: `out/final.mp4`, 1080x1920, 30 fps.
   If there is no footage, ask for it. If the user declines, render without a presenter and say so.
 - Never invent numbers, reviews, names or results in cards. Use only facts in the script or given by the user.
   UI labels without claims (Audience, Budget, Saved) are fine.
-- Only Latin-script captions (English/Hinglish). Devanagari needs another font and is not supported.
+- Both Latin (English/Hinglish via `Inter` / `Instrument Serif Italic`) and Devanagari Hindi (`Anek Devanagari` / `Noto Sans Devanagari` via Pillow HarfBuzz/`raqm`) are supported automatically.
+- `render.py` enforces Instagram safe zones (`top 265`, `bottom <= 1500`, `sides 80`), rounded image cards, high-contrast lime keywords (`#C6F04A` on dark, `#4E6800` on light), and `loudnorm=I=-16:TP=-1` even when `--music` is used.
 
 ## Setup (once)
 Needs ffmpeg on PATH.
