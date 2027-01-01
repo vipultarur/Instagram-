@@ -190,4 +190,42 @@ Track every Reel here with exact metrics, binary scorecard results, root causes,
   - **Reel #4 (`R17` high-motion storytelling + Story push)** **WON `3–30 s` holding (`13.6%` finished — `2.4×` Reel #2!) & Stories (`22.4%`)**, *lost `0–3 s` (`41.8%` kept) because Frame 0 showed a wide seated chair with zero visible proof/result!*
 - **Rule Added:** **`R18` — Combine Frame-0 Visual Proof + 4-Point Hook Check** (NEVER open with `2+ s` of a dim/boring/wide static setup — trigger the visual contrast/result **inside `0.0–1.0 s`**, hit the major pattern interrupt **before `2.0 s`**, and keep `R17` motion + `R16` Auto-DM!).
 
+---
+
+## Slump Audit — Reels #5, #6 & #7 (Snapshot: Fri Jan 1, 2027 · `9:37–9:38 AM IST`)
+> *User reported the last 4 Reels all failed below `500` IG views vs a `3,000` view target. 3 screenshots were attached (4th Reel screenshot not attached → `PENDING`). Exact IG/FB split verified arithmetically (`IG + FB = Total`). Retention end-timestamps were slightly blurry at 158px source width and are marked `PENDING` rather than guessed.*
+
+### Side-by-Side Exact Metrics
+| Metric | **Reel #5: `3 Secret Tools` (Dec 29)** | **Reel #6: `4 Logos — Google Flow 3D` (Dec 30)** | **Reel #7: `5 Checks — Site Not on Google?` (Dec 31, ~12h+)** | **Benchmark: Reel #2 (`5 ChatGPT Shortcuts`)** |
+|---|---:|---:|---:|---:|
+| **Total Views (IG + FB)** | `702` | `690` | `415` | **`2,464`** |
+| **IG Views (ONLY IG)** | **`428`** *(below typical!)* | **`473`** *(below typical!)* | **`217`** *(~half of typical!)* | **`2,263`** *(~9× typical!)* |
+| **FB Views** | `274` (`39%`) | `217` (`31%`) | `198` (`48%`) | `201` (`8%`) |
+| **Viewers** | `257` | `314` | `141` | `1,857` |
+| **Avg Watch Time** | **`6s`** | **`4s`** *(ALL-TIME LOW!)* | **`5s`** | `7s` |
+| **Skip Rate (3s)** | **`70.0%` (`Higher`)** | **`76.4%` (`Higher` — WORST EVER!)** | **`73.3%` (`Higher`)** | **`50.5%` (`Lower`)** |
+| **Likes / Like Rate** | `31` (`9.3%`, `Lower`) | `37` (`10.1%`, `Higher`) | `22` (`14.4%`, `Higher`) | `73` (`3.6%`) |
+| **Comments / Rate** | `2` (`0.7%`, `Higher`) | `1` (`0.3%`, `Lower`) | `0` *(rate cut off)* | `2` (`0.1%`) |
+| **Shares / Share Rate** | **`1` (`0.3%`, `Lower`)** | **`0` (`0.0%`, `Lower`)** | `0` raw (`0.7%` shown — lag/sync) | **`47` (`2.6%`, `Higher`)** |
+| **Saves / Save Rate** | `3` (`1.0%`, `Higher`) | **`1` (`0.3%`, `Lower`)** | `0` *(rate cut off)* | **`36` (`1.9%`, `Higher`)** |
+| **Reposts / Rate** | `1` (`0.3%`) | `1` (`0.3%`) | `0` | `8` (`0.4%`) |
+| **Follows** | **`0`** | **`0`** | **`0`** | **`9`** |
+| **Frame 0 Visual** | Distant full-body blue jacket in empty white room | Plain waist-up brown sweater in empty white room | `PENDING` *(screenshot cropped)* | **3-Row `BEFORE → AFTER` Split + `/command` bar!** |
+| **Cover Style** | White grid + blue title + 3 fingers + yellow pill | White grid + blue title + pinch + yellow pill | White grid + blue title + 5 fingers + yellow pill | `BEFORE → AFTER` visual proof |
+| **Top Sources** | Reels `38.3%`, Feed `37.4%`, Stories `15.8%`, Explore `5.0%`, Profile `2.4%` | Reels `48.2%`, Feed `35.5%`, Stories `10.0%`, Explore `5.1%`, Profile `0.4%` | `PENDING` | **Reels `77.4%`, Explore `8.6%`!** |
+| **Duration / Audience / Non-followers** | `PENDING` | `PENDING` | `PENDING` | `30s` / `88.3%` non-followers |
+
+### Binary Scorecard (`0–1 / 6` Scored Metrics — Total Collapse!)
+- **Reel #5 (`3 Secret Tools`):** Views vs Typical **FAIL** · Skip `<55%` **FAIL** (`70.0%`) · Shares `≥1%` **FAIL** (`0.3%`) · Saves `≥1%` **PASS** (`1.0%`) · Follows `≥1/250` **FAIL** (`0`) → **`1 / 5` scored PASS**
+- **Reel #6 (`4 Logos`):** Views vs Typical **FAIL** · Skip `<55%` **FAIL** (`76.4%`) · Shares `≥1%` **FAIL** (`0.0%`) · Saves `≥1%` **FAIL** (`0.3%`) · Follows `≥1/250` **FAIL** (`0`) → **`0 / 5` scored PASS**
+- **Reel #7 (`5 Checks`):** Views vs Typical **FAIL** · Skip `<55%` **FAIL** (`73.3%`) · Raw Shares `0` **FAIL** (`0.7%` rate displayed, 0 count) · Follows `≥1/250` **FAIL** (`0`) → **`0 / 4` scored PASS**
+
+### Brutal Root-Cause Diagnosis (Why All 3 Stalled Below `500` IG Views)
+1. **Empty White AI Studio Frame 0 Killed `0–3s` (`70.0%–76.4%` Skip!):** Despite writing `R18` on paper, the actual uploaded videos opened on **Vipul standing alone in an empty pale white AI room** with zero visual proof, zero contrast, and zero readable hook text in Frame 0 (`4 Logos`: plain brown sweater → **`76.4%` skip, `4s` avg watch!**).
+2. **Zero Shareability (`1` total share across 3 Reels!):** Reel #2 got **`47` shares (`2.6%`)** and exploded to `2,464` views; Reels #5–#7 got **`1 + 0 + 0 = 1` share**, trapping them inside followers (`217–473` IG views).
+3. **Clone Template Fatigue:** ALL 3 Reels used the **exact same recycled wrapper** — white graph-paper grid cover, blue number (`3` / `4` / `5`), holding up fingers, yellow `"COMMENT ..."` pill, AI studio lecture, `"PDF bhej dunga"` ending. Viewers scroll past instantly because it feels like yesterday's video + generic ad.
+4. **Too Niche / Too Long (`30–40s`) vs Payoff:** `GSC / Sitemap / llms.txt / Bing` only hits a tiny sliver of viewers who already own an unindexed website — almost zero everyday emotion, shock, humor, or share reason.
+5. **Rules Added:** **`R20` — Emergency Pattern-Break Protocol (Break the `500`-View Wall to Hit `3K+`)** — ban empty white AI Frame 0, ban consecutive `N-Things + Comment PDF` clone Reels, switch to **real screen recordings / hard `BEFORE → AFTER` Frame 0 / raw relatable comedy or challenge (`12–20s`)**, and test **1 pure Share-magnet Reel with ZERO PDF keyword ask!**
+
+
 
